@@ -1,0 +1,88 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Product Details — Averia</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .product-container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+      display: flex;
+      gap: 20px;
+    }
+    .product-container img {
+      width: 400px;
+      height: auto;
+      border-radius: 12px;
+    }
+    .product-info {
+      flex: 1;
+    }
+    .product-info h2 {
+      margin-top: 0;
+    }
+    .product-info button {
+      margin-top: 20px;
+      padding: 12px 20px;
+      background: var(--brand);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="sh-header">
+    <div class="sh-header-top">
+      <a href="index.html" class="sh-logo">
+        <img src="averia-logo.png" alt="Averia" loading="lazy" />
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <div class="product-container" id="product-details">
+      <!-- Product details will load here -->
+    </div>
+  </main>
+
+  <script>
+    const product = JSON.parse(localStorage.getItem("selectedProduct"));
+    const container = document.getElementById("product-details");
+
+    if (product) {
+      container.innerHTML = `
+        <img src="${product.image}" alt="${product.name}">
+        <div class="product-info">
+          <h2>${product.name}</h2>
+          <p><strong>Price:</strong> ₹${product.price}</p>
+          <button onclick="addToCart()">Add to Cart</button>
+        </div>
+      `;
+    } else {
+      container.innerHTML = "<p>Product not found.</p>";
+    }
+
+    function addToCart() {
+      let cart = JSON.parse(localStorage.getItem("cart")) || [];
+      let existing = cart.find(item => item.name === product.name);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ ...product, qty: 1 });
+      }
+      localStorage.setItem("cart", JSON.stringify(cart));
+      alert(`${product.name} added to cart 🛒`);
+    }
+  </script>
+</body>
+</html>

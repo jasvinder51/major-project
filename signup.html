@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up - Averia</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { display: flex; justify-content: center; align-items: center; height: 100vh; background: var(--bg); }
+    .form-box {
+      background: #fff; padding: 30px; border-radius: 12px;
+      box-shadow: var(--shadow); width: 320px; text-align: center;
+    }
+    .form-box h2 { margin-bottom: 20px; }
+    .form-box input {
+      width: 100%; padding: 10px; margin: 8px 0;
+      border: 1px solid #ddd; border-radius: 8px;
+    }
+    .form-box button {
+      width: 100%; padding: 12px; background: var(--brand);
+      border: none; color: #fff; font-weight: bold;
+      border-radius: 8px; cursor: pointer;
+    }
+    .form-box p { margin-top: 12px; font-size: 14px; }
+    .form-box a { color: var(--brand); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="form-box">
+    <h2>Sign Up</h2>
+    <form action="#">
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <input type="password" placeholder="Confirm Password" required>
+      <button type="submit">Sign Up</button>
+    </form>
+    <p>Already have an account? <a href="login.html">Login</a></p>
+  </div>
+</body>
+</html>

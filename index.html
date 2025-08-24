@@ -1,0 +1,353 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Averia — Online Shopping</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <header class="sh-header">
+    <div class="sh-header-top">
+      <button id="mobile-nav-toggle" class="hamburger">☰</button> <!-- NEW -->
+      <div class="sh-header-spacer"></div>
+
+      <div class="sh-logo">
+        <img src="averia-logo.png" alt="Averia" loading="lazy" />
+      </div>
+
+      <div class="sh-icons">
+        <div class="sh-search">
+          <input type="text" placeholder="Search for products, brands and more">
+          <button class="search-btn">
+            <img src="search.png" alt="Search" loading="lazy">
+          </button>
+        </div>
+
+        <a href="cart.html" title="Cart">
+          <img src="cart.png.png" alt="Cart" class="cart-icon" loading="lazy">
+        </a>
+
+        <a href="login.html" title="Account">
+          <img src="user.png" alt="Profile" style="width:24px; height:24px;" loading="lazy">
+        </a>
+      </div>
+    </div>
+
+    <!-- NAV -->
+    <nav class="sh-nav">
+      <div class="nav-item">
+        <a href="#" class="nav-link">Men</a>
+        <div class="mega-dropdown">
+          <div class="col">
+            <h4>Topwear</h4>
+            <a href="#">T-Shirts</a>
+            <a href="#">Casual Shirts</a>
+            <a href="#">Formal Shirts</a>
+          </div>
+          <div class="col">
+            <h4>Bottomwear</h4>
+            <a href="#">Jeans</a>
+            <a href="#">Trousers</a>
+            <a href="#">Shorts</a>
+          </div>
+          <div class="col">
+            <h4>Footwear</h4>
+            <a href="#">Sports Shoes</a>
+            <a href="#">Casual Shoes</a>
+            <a href="#">Sandals</a>
+          </div>
+          <div class="col">
+            <h4>Accessories</h4>
+            <a href="#">Watches</a>
+            <a href="#">Belts</a>
+            <a href="#">Wallets</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <a href="#" class="nav-link">Women</a>
+        <div class="mega-dropdown">
+          <div class="col">
+            <h4>Indian Wear</h4>
+            <a href="#">Kurtas & Suits</a>
+            <a href="#">Sarees</a>
+            <a href="#">Lehengas</a>
+          </div>
+          <div class="col">
+            <h4>Western Wear</h4>
+            <a href="#">Dresses</a>
+            <a href="#">Jeans</a>
+            <a href="#">Skirts</a>
+          </div>
+          <div class="col">
+            <h4>Footwear</h4>
+            <a href="#">Heels</a>
+            <a href="#">Flats</a>
+            <a href="#">Boots</a>
+          </div>
+          <div class="col">
+            <h4>Accessories</h4>
+            <a href="#">Handbags</a>
+            <a href="#">Jewellery</a>
+            <a href="#">Beauty</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <a href="#" class="nav-link">Kids</a>
+        <div class="mega-dropdown">
+          <div class="col">
+            <h4>Boys</h4>
+            <a href="#">T-Shirts</a>
+            <a href="#">Shirts</a>
+            <a href="#">Jeans</a>
+          </div>
+          <div class="col">
+            <h4>Girls</h4>
+            <a href="#">Tops</a>
+            <a href="#">Dresses</a>
+            <a href="#">Skirts</a>
+          </div>
+          <div class="col">
+            <h4>Footwear</h4>
+            <a href="#">Casual Shoes</a>
+            <a href="#">Sandals</a>
+            <a href="#">Sports Shoes</a>
+          </div>
+          <div class="col">
+            <h4>Accessories</h4>
+            <a href="#">School Bags</a>
+            <a href="#">Watches</a>
+            <a href="#">Toys</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <a href="#" class="nav-link">Home & Living</a>
+        <div class="mega-dropdown">
+          <div class="col">
+            <h4>Furnishings</h4>
+            <a href="#">Bedsheets</a>
+            <a href="#">Curtains</a>
+            <a href="#">Cushions</a>
+          </div>
+          <div class="col">
+            <h4>Décor</h4>
+            <a href="#">Wall Art</a>
+            <a href="#">Vases</a>
+            <a href="#">Clocks</a>
+          </div>
+          <div class="col">
+            <h4>Kitchen</h4>
+            <a href="#">Cookware</a>
+            <a href="#">Dining</a>
+            <a href="#">Storage</a>
+          </div>
+          <div class="col">
+            <h4>Lighting</h4>
+            <a href="#">Lamps</a>
+            <a href="#">Ceiling Lights</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <a href="#" class="nav-link">Beauty</a>
+        <div class="mega-dropdown">
+          <div class="col">
+            <h4>Makeup</h4>
+            <a href="#">Lipstick</a>
+            <a href="#">Eyeliner</a>
+            <a href="#">Foundation</a>
+          </div>
+          <div class="col">
+            <h4>Skincare</h4>
+            <a href="#">Moisturisers</a>
+            <a href="#">Face Wash</a>
+            <a href="#">Sunscreen</a>
+          </div>
+          <div class="col">
+            <h4>Haircare</h4>
+            <a href="#">Shampoo</a>
+            <a href="#">Conditioner</a>
+            <a href="#">Hair Oil</a>
+          </div>
+          <div class="col">
+            <h4>Fragrances</h4>
+            <a href="#">Perfumes</a>
+            <a href="#">Deodorants</a>
+          </div>
+        </div>
+      </div>
+
+      <a href="#" class="nav-link nav-offers">Offers</a>
+    </nav>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="hero-banner">
+    <div class="slides">
+      <div class="slide"><img src="herobanner.jpg" alt="Banner 1" loading="lazy"></div>
+      <div class="slide"><img src="herobanner1.jpg" alt="Banner 2" loading="lazy"></div>
+      <div class="slide"><img src="herobanner2.jpg" alt="Banner 3" loading="lazy"></div>
+    </div>
+  </section>
+
+   <!-- CRAZY DEALS -->
+<section class="sh-section">
+  <div class="sh-section__top">
+    <h2>Crazy Deals</h2>
+  </div>
+  <div class="sh-row" id="sh-deals">
+
+    <div class="sh-deal" data-id="deal1" data-name="Denim Jacket" data-price="1299" data-image="crazydeal1-logo.jpg">
+      <img src="crazydeal1-logo.jpg" alt="Denim Jacket" loading="lazy">
+      <p>Denim Jacket • ₹1299</p>
+    </div>
+
+    <div class="sh-deal" data-id="deal2" data-name="Summer Dress" data-price="999" data-image="crazydeal2-logo.jpg">
+      <img src="crazydeal2-logo.jpg" alt="Summer Dress" loading="lazy">
+      <p>Summer Dress • ₹999</p>
+    </div>
+
+    <div class="sh-deal" data-id="deal3" data-name="Sports Shoes" data-price="1799" data-image="crazydeal3-logo.jpg">
+      <img src="crazydeal3-logo.jpg" alt="Sports Shoes" loading="lazy">
+      <p>Sports Shoes • ₹1799</p>
+    </div>
+
+    <div class="sh-deal" data-id="deal4" data-name="Casual Kurta" data-price="899" data-image="crazydeal4-logo.jpg">
+      <img src="crazydeal4-logo.jpg" alt="Casual Kurta" loading="lazy">
+      <p>Casual Kurta • ₹899</p>
+    </div>
+
+    <div class="sh-deal" data-id="deal5" data-name="Smartwatch" data-price="1999" data-image="crazydeal5-logo.jpg">
+      <img src="crazydeal5-logo.jpg" alt="Smartwatch" loading="lazy">
+      <p>Smartwatch • ₹1999</p>
+    </div>
+
+  </div>
+</section>
+
+   <!-- SHOP BY CATEGORY -->
+<section class="sh-section sh-section--alt">
+  <h2>Shop by Category</h2>
+  <div class="sh-cats">
+
+    <div class="sh-cat" data-id="cat1" data-name="Men's Collection" data-price="1499" data-image="menfashion.jpg">
+      <img src="menfashion.jpg" alt="Men" loading="lazy">
+      <p>Men</p>
+    </div>
+
+    <div class="sh-cat" data-id="cat2" data-name="Women's Collection" data-price="1999" data-image="womenfashion.jpg">
+      <img src="womenfashion.jpg" alt="Women" loading="lazy">
+      <p>Women</p>
+    </div>
+
+    <div class="sh-cat" data-id="cat3" data-name="Kids Collection" data-price="999" data-image="kidsfashion.jpg">
+      <img src="kidsfashion.jpg" alt="Kids" loading="lazy">
+      <p>Kids</p>
+    </div>
+
+    <div class="sh-cat" data-id="cat4" data-name="Footwear Collection" data-price="1299" data-image="footwear.jpg">
+      <img src="footwear.jpg" alt="Footwear" loading="lazy">
+      <p>Footwear</p>
+    </div>
+
+    <div class="sh-cat" data-id="cat5" data-name="Accessories Collection" data-price="799" data-image="accessories.jpg">
+      <img src="accessories.jpg" alt="Accessories" loading="lazy">
+      <p>Accessories</p>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- PROMO WIDE -->
+  <section class="sh-promo">
+    <img src="promobanner.jpg" alt="" loading="lazy">
+  </section>
+
+   
+ <!-- BRANDS YOU LOVE -->
+<section class="sh-section">
+  <h2>Brands You Love</h2>
+  <div class="sh-brands">
+
+    <div class="sh-brand" data-brand="Nike">
+      <img src="nike.jpg" alt="Nike" title="Nike" loading="lazy">
+    </div>
+
+    <div class="sh-brand" data-brand="Puma">
+      <img src="puma.png" alt="Puma" title="Puma" loading="lazy">
+    </div>
+
+    <div class="sh-brand" data-brand="Adidas">
+      <img src="adidas.png" alt="Adidas" title="Adidas" loading="lazy">
+    </div>
+
+    <div class="sh-brand" data-brand="ZARA">
+      <img src="zara.png" alt="ZARA" title="ZARA" loading="lazy">
+    </div>
+
+    <div class="sh-brand" data-brand="Levi's">
+      <img src="levis.png" alt="Levi's" title="Levi's" loading="lazy">
+    </div>
+
+    <div class="sh-brand" data-brand="GUCCI">
+      <img src="gucci_logo_PNG1.png" alt="GUCCI" title="GUCCI" loading="lazy">
+    </div>
+
+  </div>
+</section>
+
+  <!-- FOOTER -->
+  <footer class="sh-footer">
+    <div class="sh-footer__wrap">
+      <div class="sh-foot-col">
+        <h4>Shop</h4>
+        <a href="#">Men</a><a href="#">Women</a><a href="#">Kids</a>
+        <a href="#">Home & Living</a><a href="#">Beauty</a>
+        <a href="#">Gift Cards</a><a href="#">Insider</a>
+      </div>
+      <div class="sh-foot-col">
+        <h4>Customer Policies</h4>
+        <a href="#">Contact Us</a><a href="#">FAQ</a><a href="#">T&C</a>
+        <a href="#">Terms of Use</a><a href="#">Track Orders</a>
+        <a href="#">Shipping</a><a href="#">Cancellation</a>
+        <a href="#">Returns</a><a href="#">Privacy Policy</a>
+        <a href="#">Grievance Officer</a>
+      </div>
+      <div class="sh-foot-col">
+        <h4>Useful Links</h4>
+        <a href="#">Blog</a><a href="#">Careers</a><a href="#">Site Map</a>
+        <a href="#">Corporate Information</a><a href="#">Whitehat</a>
+      </div>
+      <div class="sh-foot-col">
+        <h4>Contact Us</h4>
+        <p>Email: support@averia.com</p>
+        <p>Phone: +91 98765 43210</p>
+        <p>Address: Mumbai, India</p>
+        <h4>Follow Us</h4>
+        <div class="sh-social">
+          <a href="#">Instagram</a><a href="#">Facebook</a>
+          <a href="#">Twitter</a><a href="#">YouTube</a>
+        </div>
+      </div>
+    </div>
+    <div class="sh-footer__bottom">
+      <p>© <span id="footer-year"></span> Averia. All rights reserved.</p>
+      <p>Made with ❤️ in India</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

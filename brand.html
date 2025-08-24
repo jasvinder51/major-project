@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Brand Products — Averia</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .brand-container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+    }
+    .brand-products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .brand-card {
+      border: 1px solid #eee;
+      padding: 10px;
+      border-radius: 8px;
+      text-align: center;
+      box-shadow: var(--shadow-light);
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+    .brand-card:hover {
+      transform: scale(1.05);
+    }
+    .brand-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="sh-header">
+    <div class="sh-header-top">
+      <a href="index.html" class="sh-logo">
+        <img src="averia-logo.png" alt="Averia" loading="lazy" />
+      </a>
+      <h2 id="brand-title"></h2>
+    </div>
+  </header>
+
+  <main>
+    <div class="brand-container">
+      <div class="brand-products" id="brand-products"></div>
+    </div>
+  </main>
+
+  <script>
+    const brand = localStorage.getItem("selectedBrand");
+    const brandTitle = document.getElementById("brand-title");
+    const brandProductsContainer = document.getElementById("brand-products");
+
+    brandTitle.textContent = brand ? brand + " Products" : "Brand Products";
+
+    
+    const allProducts = [
+      { name: "Nike Air Shoes", brand: "Nike", price: 2999, image: "nikeair.jpg" },
+      { name: "Adidas Running Tee", brand: "Adidas", price: 1499, image: "adidasrunningtee.jpg" },
+      { name: "Puma Hoodie", brand: "Puma", price: 1999, image: "pumahoodie.jpg" },
+      { name: "zara jacket", brand: "ZARA", price: 999, image: "zarajacket.jpg" },
+      { name: "Levi's Denim Jacket", brand: "Levi's", price: 2499, image: "levisdenim.jpg" }
+    ];
+
+     
+    const filteredProducts = allProducts.filter(p => p.brand === brand);
+
+    if (filteredProducts.length > 0) {
+      filteredProducts.forEach(product => {
+        const div = document.createElement("div");
+        div.className = "brand-card";
+        div.innerHTML = `
+          <img src="${product.image}" alt="${product.name}">
+          <h3>${product.name}</h3>
+          <p>₹${product.price}</p>
+        `;
+        
+        div.addEventListener("click", () => {
+          localStorage.setItem("selectedProduct", JSON.stringify(product));
+          window.location.href = "product.html";
+        });
+        brandProductsContainer.appendChild(div);
+      });
+    } else {
+      brandProductsContainer.innerHTML = "<p>No products available for this brand.</p>";
+    }
+  </script>
+</body>
+</html>
